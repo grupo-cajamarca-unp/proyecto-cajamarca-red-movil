@@ -1,0 +1,8 @@
+caso,cob_sin_sombra_%,cob_con_sombra_%,prob_90_%,rsrp_p5_dBm,sinr_p5_dB,sinr_ge_-3dB_%,area_debil_km2,cambio_cob_sombra_pts,cumple_95
+Base (red optimizada),98.52,95.52,89.35,-98.85,-4.37,87.53,0.81,0.0,sí
+Sigma exterior 10 dB,98.52,90.24,65.33,-98.85,-4.37,87.53,0.81,-5.28,no
++3 dB de pérdida uniforme (vegetación o -3 dB de potencia),97.37,91.84,76.24,-101.85,-4.37,87.5,1.45,-3.67,no
++6 dB de pérdida uniforme,95.17,85.99,55.03,-104.85,-4.38,87.45,2.66,-9.53,no
+O2I de tipo alto (+10.1 dB) en las zonas con cobertura interior,91.12,82.55,53.68,-106.38,-4.39,87.41,4.88,-12.97,no
+"Sin relieve (difracción = 0), aproximado",98.96,96.05,90.48,-98.03,-4.26,88.32,0.57,0.53,sí
+"Relieve doble (difracción x2), aproximado",97.48,94.62,88.42,-99.94,-4.86,85.86,1.38,-0.9,no

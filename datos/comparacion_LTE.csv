@@ -1,0 +1,14 @@
+indicador,antes,despues,cambio
+Cobertura sin sombra (%),96.3,98.52,2.22
+Cobertura con sombra (%),92.75,95.52,2.77
+Probabilidad puntual >= 90 % (%),81.96,89.35,7.39
+RSRP p5 (dBm),-102.58,-98.85,3.73
+SINR p5 (dB),-5.48,-4.37,1.11
+SINR p50 (dB),0.29,1.01,0.72
+Área con SINR >= -3 dB (%),79.64,87.53,7.89
+Área con SINR >= 0 dB (%),52.79,59.66,6.87
+Throughput p5 (Mbps),3.88,4.86,0.98
+Throughput p50 (Mbps),11.34,12.71,1.37
+Área débil (km²),2.03,0.81,-1.22
+Sitios en la zona de diseño,341.0,360.0,19.0
+Sitios nuevos,0.0,20.0,20.0

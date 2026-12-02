@@ -1,0 +1,13 @@
+etapa,prueba,cob_sin_sombra_%,cob_con_sombra_%,prob_90_%,sinr_ge_-3dB_%,sinr_p5_dB,debil_km2,sitios_diseno,sitios_nuevos,aceptada
+0,Base,96.31,92.73,81.92,79.6,-5.5,2.03,341,0,True
+1,giro de azimut 15°,96.15,93.17,85.36,84.7,-4.8,2.12,341,0,True
+1,giro de azimut 30°,96.12,93.26,86.17,86.4,-4.7,2.13,341,0,True
+1,giro de azimut 45°,95.98,92.91,84.71,84.7,-4.9,2.21,341,0,True
+2,+1° de tilt en Z1 y Z2,95.8,93.14,86.1,87.7,-4.5,2.31,341,0,False
+2,+2° de tilt en Z1 y Z2,95.64,92.95,85.75,88.6,-4.4,2.4,341,0,False
+2,+3° de tilt en Z1 y Z2,95.34,92.72,85.3,89.2,-4.3,2.56,341,0,False
+3,tilt -2° en sectores de manchas de borde (5 sectores),96.15,93.28,86.22,86.4,-4.7,2.12,341,0,False
+3,azimut hacia las manchas fuera de eje (1 sectores),96.12,93.26,86.18,86.4,-4.7,2.13,341,0,False
+3,+3 dB en sectores de manchas por relieve (17 sectores),96.31,93.51,86.57,86.6,-4.6,2.03,341,0,True
+4,ronda 1: 10 sitios nuevos,97.83,94.86,88.43,87.4,-4.4,1.2,351,10,True
+4,ronda 2: 10 sitios nuevos,98.49,95.52,89.35,87.4,-4.4,0.83,360,20,True

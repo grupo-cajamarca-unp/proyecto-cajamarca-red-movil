@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, cítalo con estos datos."
+title: "Planificación, dimensionamiento y simulación de una red móvil 4G LTE y 5G NR en Cajamarca Urbana"
+type: software
+authors:
+  - name: "Grupo de Cajamarca"
+repository-code: "https://github.com/grupo-cajamarca-unp/proyecto-cajamarca-red-movil"
+date-released: "2026-12-01"
+keywords:
+  - 4G LTE
+  - 5G NR
+  - planificación de redes móviles
+  - link budget
+  - QGIS
+  - Python
+  - Cajamarca
+abstract: "Planificación de una red móvil híbrida LTE 1800 MHz y NR 3.5 GHz para Cajamarca Urbana: balance de enlace, simulación de cobertura con relieve, optimización de RF y plan de parámetros de radio."

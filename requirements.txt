@@ -1,0 +1,13 @@
+numpy
+scipy
+pandas
+matplotlib
+rasterio
+geopandas
+pyproj
+shapely
+networkx
+python-sat
+scikit-learn
+openpyxl
+requests

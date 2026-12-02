@@ -1,0 +1,23 @@
+# entorno de Python
+.venv/
+__pycache__/
+*.pyc
+# descargas originales (se recrean con 02_descargar_rasters.py)
+datos/dem_cajamarca.tif
+datos/worldcover_cajamarca.tif
+# temporales
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.synctex.gz
+~$*
+*.qgz~
+*.qgs~
+# por ahora fuera del repositorio
+informe/
+presentacion/
+subir_latex/

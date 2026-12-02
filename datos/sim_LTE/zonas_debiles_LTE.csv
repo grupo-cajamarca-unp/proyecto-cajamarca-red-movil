@@ -1,0 +1,83 @@
+mancha,area_ha,zona,rsrp_medio,rsrp_min,pendiente_media_pct,difraccion_media_db,x_utm,y_utm,lon,lat,sector_servidor,dist_servidor_m,fuera_de_eje_deg,tilt_servidor_deg,causa_probable,primera_prueba
+56,32.44,2,-114.8,-131.1,35.9,2.6,773430.8,9206887.0,-78.524269,-7.168495,LTE_202_S2,518,10,11.5,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+5,29.94,3,-112.3,-122.7,53.6,0.8,773193.1,9211186.0,-78.526629,-7.129655,LTE_463_S3,1111,33,2.9,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+14,28.12,3,-114.4,-132.5,44.2,3.7,772765.0,9209532.4,-78.530422,-7.14462,LTE_436_S2,1349,11,15.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+71,12.12,3,-112.0,-120.8,33.3,3.1,774303.6,9205700.8,-78.516313,-7.179173,LTE_371_S1,1247,6,5.8,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+15,11.69,2,-116.4,-131.2,41.2,1.7,773771.7,9209984.4,-78.521335,-7.140486,LTE_140_S1,432,10,8.5,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+4,8.06,3,-108.6,-116.5,26.3,4.4,774076.8,9211787.3,-78.518662,-7.124178,LTE_308_S1,589,8,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+46,7.12,3,-109.5,-116.2,36.9,11.1,772358.3,9207398.5,-78.533998,-7.163925,LTE_409_S2,588,11,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+7,6.69,3,-109.3,-115.8,35.3,1.4,775814.4,9211369.0,-78.502921,-7.127873,LTE_321_S1,1233,23,3.0,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+80,6.12,3,-108.8,-117.9,36.7,3.8,776274.5,9204210.7,-78.498405,-7.192542,LTE_149_S2,578,26,5.6,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+10,6.0,2,-113.7,-128.0,42.4,7.9,773952.3,9210508.6,-78.519727,-7.13574,LTE_301_S2,254,39,15.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+79,4.69,3,-108.3,-114.2,27.2,3.4,775021.2,9204253.8,-78.509748,-7.192214,LTE_159_S3,713,40,5.2,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+38,4.31,3,-108.5,-120.0,44.1,2.7,772562.9,9208142.6,-78.532183,-7.15719,LTE_415_S2,1125,22,2.0,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+66,3.75,3,-109.4,-118.6,43.1,2.6,780990.0,9206109.6,-78.455832,-7.175147,LTE_389_S1,726,58,2.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+35,3.69,3,-108.6,-117.4,36.0,0.6,772164.2,9208143.9,-78.535791,-7.157197,LTE_425_S2,872,37,5.3,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+58,3.62,3,-114.3,-123.3,30.6,8.7,772736.6,9207019.8,-78.530557,-7.167329,LTE_396_S1,648,20,9.6,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+28,3.12,3,-106.9,-108.2,33.6,0.6,772098.0,9208556.5,-78.53641,-7.153472,LTE_415_S2,699,52,2.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+68,3.0,3,-112.8,-120.1,55.3,4.3,781481.2,9206136.5,-78.451389,-7.174879,LTE_406_S3,962,36,8.8,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+82,2.44,3,-107.6,-111.8,22.4,9.4,776770.8,9203997.8,-78.493904,-7.194441,LTE_366_S1,346,51,9.4,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+31,2.0,3,-107.1,-110.2,29.6,1.1,781839.8,9208375.0,-78.448256,-7.154632,LTE_252_S2,607,14,4.3,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+41,1.75,2,-108.3,-115.3,38.6,0.7,772683.0,9207864.3,-78.531083,-7.159699,LTE_229_S1,134,46,15.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+2,1.75,3,-108.2,-111.3,24.9,3.8,781391.1,9212333.9,-78.452514,-7.118878,LTE_488_S2,798,7,11.1,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+39,1.69,3,-108.0,-111.3,41.3,0.5,781589.4,9208156.9,-78.450511,-7.156615,LTE_258_S2,635,68,2.4,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+3,1.62,3,-106.3,-108.4,47.4,3.9,777360.6,9211738.5,-78.48895,-7.124458,LTE_328_S1,863,3,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+44,1.62,2,-111.0,-117.7,36.1,0.2,772709.6,9207574.0,-78.530828,-7.162321,LTE_229_S3,227,46,6.1,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+11,1.5,3,-108.6,-110.8,28.1,0.9,772801.0,9210615.6,-78.530149,-7.134829,LTE_451_S2,1325,8,15.0,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+67,1.38,3,-109.0,-114.2,40.0,12.9,781219.3,9206169.3,-78.45376,-7.174596,LTE_311_S3,342,5,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+30,0.81,3,-107.5,-109.8,28.8,4.1,782212.5,9208543.3,-78.444893,-7.153092,LTE_317_S2,404,64,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+76,0.75,3,-107.2,-110.2,24.2,7.6,774272.9,9204729.2,-78.516543,-7.187955,LTE_158_S3,739,15,4.2,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+69,0.75,2,-108.0,-110.8,34.9,0.7,774633.3,9206139.6,-78.513351,-7.175191,LTE_187_S2,308,18,15.0,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+43,0.69,3,-111.6,-115.5,46.3,1.1,772128.4,9207733.0,-78.536095,-7.160913,LTE_425_S2,1251,46,5.3,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+26,0.56,3,-106.6,-107.6,26.9,8.8,782126.4,9208687.5,-78.445679,-7.151793,LTE_317_S3,282,36,5.5,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+27,0.56,3,-105.6,-106.7,22.6,3.8,772320.8,9208662.5,-78.534399,-7.152503,LTE_432_S2,816,49,15.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+13,0.5,3,-105.3,-105.7,23.7,0.6,772656.2,9210415.6,-78.531449,-7.136643,LTE_436_S2,894,30,15.0,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+61,0.44,1,-106.8,-108.6,36.0,0.3,774473.2,9207016.1,-78.514843,-7.167277,LTE_052_S2,107,62,15.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+70,0.44,3,-106.5,-108.5,53.0,6.0,781823.2,9206091.1,-78.448292,-7.175272,LTE_312_S3,501,3,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+48,0.38,2,-108.1,-109.7,21.6,0.0,772875.0,9207416.7,-78.529324,-7.163735,LTE_211_S1,141,78,15.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+65,0.38,3,-106.5,-107.8,32.8,0.0,773537.5,9206575.0,-78.523288,-7.17131,LTE_397_S1,258,51,2.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+32,0.38,3,-105.2,-105.5,26.5,0.0,781962.5,9208475.0,-78.447151,-7.153722,LTE_411_S1,828,27,7.5,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+12,0.38,2,-108.5,-113.9,48.7,7.6,773766.7,9210666.7,-78.521414,-7.13432,LTE_300_S2,183,15,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+49,0.31,2,-111.4,-115.6,35.7,12.6,773187.5,9207437.5,-78.526497,-7.163532,LTE_070_S3,156,51,4.4,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+21,0.31,3,-108.7,-109.7,23.7,10.3,772412.5,9208937.5,-78.533583,-7.150013,LTE_432_S2,582,35,15.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+37,0.31,2,-109.3,-112.5,25.3,4.5,772587.5,9208272.5,-78.531967,-7.156015,LTE_243_S3,226,26,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+81,0.31,3,-108.3,-110.8,22.9,7.8,775057.5,9204132.5,-78.509414,-7.193309,LTE_309_S3,596,65,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+73,0.31,2,-106.2,-107.9,39.8,0.5,774762.5,9205987.5,-78.512175,-7.176559,LTE_029_S3,288,35,2.0,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+19,0.31,3,-108.3,-112.0,32.5,17.9,772697.5,9209157.5,-78.531014,-7.148011,LTE_253_S1,379,9,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+74,0.25,3,-105.7,-106.5,31.1,0.0,774475.0,9205137.5,-78.514734,-7.184255,LTE_158_S3,557,53,4.2,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+59,0.25,2,-105.8,-106.3,38.0,0.0,773356.2,9207118.8,-78.524955,-7.166404,LTE_202_S2,220,25,11.5,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+72,0.25,3,-106.4,-107.3,54.7,0.0,782025.0,9206062.5,-78.446464,-7.17552,LTE_400_S3,1008,12,4.8,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+1,0.25,3,-105.9,-106.6,33.3,0.0,772275.0,9212950.0,-78.535021,-7.113757,LTE_341_S3,513,69,2.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+6,0.19,3,-107.9,-109.5,26.3,6.8,774345.8,9211604.2,-78.51622,-7.125819,LTE_331_S3,461,40,2.7,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+33,0.19,3,-106.8,-108.1,29.3,5.4,782037.5,9208529.2,-78.446475,-7.153228,LTE_411_S1,847,21,7.5,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+47,0.19,3,-106.5,-107.8,28.9,24.4,781337.5,9207504.2,-78.452757,-7.162526,LTE_315_S3,221,13,11.2,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+75,0.19,3,-108.7,-110.4,38.0,18.8,774245.8,9205045.8,-78.516804,-7.185095,LTE_379_S2,184,25,11.3,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+53,0.19,2,-108.9,-111.1,44.6,1.8,773004.2,9207220.8,-78.528145,-7.165499,LTE_211_S2,167,63,2.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+9,0.19,3,-105.6,-106.0,46.3,0.0,776070.8,9211254.2,-78.500595,-7.128898,LTE_334_S3,998,14,3.1,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+54,0.12,2,-107.2,-107.9,36.5,1.4,773425.0,9207237.5,-78.524338,-7.165328,LTE_059_S3,267,19,2.0,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+36,0.12,2,-105.7,-106.2,30.7,0.0,772912.5,9208300.0,-78.529027,-7.15575,LTE_243_S2,102,37,15.0,Cobertura marginal,"Revisar tilt y vecinos; si persiste, sitio nuevo"
+18,0.12,3,-111.6,-114.4,31.9,3.1,772225.0,9209187.5,-78.535291,-7.147763,LTE_409_S1,1652,14,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+77,0.12,3,-106.9,-107.3,41.6,3.3,774575.0,9204562.5,-78.513801,-7.189446,LTE_158_S3,545,11,4.2,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+52,0.12,3,-106.4,-107.0,21.9,3.8,781537.5,9207275.0,-78.450936,-7.164588,LTE_411_S3,924,0,15.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+57,0.12,1,-106.7,-107.5,26.9,9.3,774075.0,9207162.5,-78.518453,-7.165974,LTE_060_S2,170,6,3.3,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+34,0.12,3,-105.4,-105.6,13.9,8.9,772300.0,9208512.5,-78.53458,-7.15386,LTE_425_S2,644,12,5.3,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+63,0.12,2,-106.4,-107.7,33.2,0.0,774087.5,9206750.0,-78.51832,-7.169701,LTE_190_S1,246,55,6.9,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+17,0.06,3,-109.3,-109.3,27.4,18.9,782437.5,9209312.5,-78.442896,-7.14613,LTE_317_S1,417,28,3.6,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+8,0.06,3,-109.0,-109.0,35.7,0.0,774837.5,9211387.5,-78.51176,-7.127754,LTE_308_S2,697,45,11.4,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+16,0.06,3,-105.9,-105.9,30.6,9.7,772787.5,9209737.5,-78.530228,-7.142765,LTE_279_S3,247,27,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+50,0.06,1,-105.1,-105.1,18.7,0.0,773387.5,9207387.5,-78.524685,-7.163974,LTE_212_S2,91,66,15.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+45,0.06,1,-105.3,-105.3,42.1,3.0,773387.5,9207612.5,-78.524696,-7.161941,LTE_071_S3,182,57,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+40,0.06,2,-106.2,-106.2,10.3,6.4,772662.5,9207962.5,-78.531273,-7.158813,LTE_237_S3,269,8,7.3,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+42,0.06,1,-105.2,-105.2,45.6,0.0,774037.5,9207812.5,-78.518824,-7.160101,LTE_082_S3,254,36,4.2,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+20,0.06,2,-105.2,-105.2,15.3,0.0,781737.5,9209112.5,-78.449219,-7.147972,LTE_269_S2,371,6,6.2,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+24,0.06,2,-108.2,-108.2,29.8,5.9,781012.5,9208862.5,-78.455766,-7.150268,LTE_260_S3,165,71,15.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+23,0.06,2,-105.0,-105.0,31.2,9.4,780962.5,9208887.5,-78.45622,-7.150044,LTE_260_S3,138,52,15.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+29,0.06,3,-105.7,-105.7,34.0,8.1,782112.5,9208587.5,-78.4458,-7.152698,LTE_317_S3,380,40,5.5,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+25,0.06,3,-106.8,-106.8,30.0,16.5,771962.5,9208762.5,-78.537646,-7.151617,LTE_425_S2,230,22,5.3,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+22,0.06,3,-105.7,-105.7,27.4,4.2,772412.5,9208887.5,-78.53358,-7.150465,LTE_253_S1,359,73,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+64,0.06,3,-106.7,-106.7,13.2,7.2,781937.5,9206612.5,-78.447284,-7.170554,LTE_407_S3,785,1,11.8,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+55,0.06,3,-105.3,-105.3,22.6,0.0,781537.5,9207212.5,-78.450933,-7.165152,LTE_311_S1,847,3,4.7,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+51,0.06,1,-105.9,-105.9,47.7,4.0,773537.5,9207312.5,-78.523324,-7.164644,LTE_071_S3,218,57,2.0,Relieve (difracción),Densificar: sitio nuevo cerca o subir el sitio vecino
+62,0.06,3,-105.4,-105.4,40.3,0.0,773737.5,9206787.5,-78.521489,-7.169379,LTE_052_S3,673,15,2.7,Borde de celda,Bajar el tilt 1 a 2° del sector servidor o subir su potencia
+60,0.06,1,-106.8,-106.8,38.1,0.0,774337.5,9207062.5,-78.516073,-7.166865,LTE_061_S3,217,73,2.0,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
+78,0.06,3,-105.6,-105.6,30.9,1.5,774837.5,9204487.5,-78.511422,-7.190111,LTE_158_S3,457,41,4.2,Fuera del eje del sector,Girar el azimut del sector servidor hacia la mancha
